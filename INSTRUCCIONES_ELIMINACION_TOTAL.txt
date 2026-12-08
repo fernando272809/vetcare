@@ -1,0 +1,10 @@
+VETCARE - ELIMINACIÓN DEFINITIVA
+
+1. Haz respaldo de la base de datos veterinariadb desde phpMyAdmin antes de usar esta función.
+2. Sustituye el proyecto anterior por este. No requiere ejecutar SQL adicional si la base de datos tiene las tablas del proyecto.
+3. En Usuarios y empleados, pulsa Eliminar definitivamente y confirma.
+4. Se eliminan cuenta, ventas, detalle_venta, citas (propias y atendidas por ese empleado), mascotas y ficha de cliente vinculadas.
+5. Si existe alguna tabla adicional con restricciones no contempladas, la transacción se revierte y se conserva todo.
+6. Los productos del inventario no se eliminan, pues son compartidos.
+7. Esta eliminación es irreversible desde la aplicación; utiliza el respaldo para recuperar datos.
+8. No se ha probado contra tu base de datos real.

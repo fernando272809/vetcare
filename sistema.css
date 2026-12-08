@@ -1,0 +1,2069 @@
+:root {
+    --ink:#203047;
+    --muted:#718096;
+    --accent:#398b83;
+    --pale:#eaf5f2
+}
+
+body {
+    background:#f5f8fa;
+    color:var(--ink)
+}
+
+.main {
+    padding:30px 34px
+}
+
+.topbar {
+    margin-bottom:25px
+}
+
+.topbar h1 {
+    font-size:27px;
+    margin:5px 0
+}
+
+.eyebrow {
+    color:var(--accent);
+    font-size:11px;
+    font-weight:800;
+    letter-spacing:1.5px
+}
+
+.hero {
+    background:linear-gradient(120deg,#287d78,#70aaa0);
+    color:white;
+    border-radius:20px;
+    padding:30px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    margin-bottom:24px;
+    box-shadow:0 12px 30px #2b71631c
+}
+
+.hero span {
+    font-size:11px;
+    letter-spacing:1.5px;
+    font-weight:800
+}
+
+.hero h2 {
+    font-size:27px;
+    margin:10px 0
+}
+
+.hero p {
+    max-width:560px;
+    line-height:1.6
+}
+
+.hero-pet {
+    font-size:58px;
+    padding:10px
+}
+
+.stats {
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+    gap:15px;
+    margin:22px 0
+}
+
+.stat-card,.form-card {
+    background:white;
+    border:1px solid #e8eef1;
+    border-radius:16px;
+    padding:20px;
+    box-shadow:0 5px 18px #20304708
+}
+
+.stat-card p {
+    margin:0 0 10px;
+    color:var(--muted)
+}
+
+.stat-card strong {
+    font-size:30px
+}
+
+.cards {
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:15px;
+    margin:18px 0
+}
+
+.quick-card {
+    display:block;
+    background:white;
+    border:1px solid #e8eef1;
+    border-radius:16px;
+    padding:21px;
+    text-decoration:none;
+    color:var(--ink);
+    transition:.2s
+}
+
+.quick-card:hover {
+    transform:translateY(-3px);
+    box-shadow:0 10px 25px #20304712
+}
+
+.quick-card h3 {
+    margin:0 0 8px
+}
+
+.quick-card p {
+    color:var(--muted);
+    line-height:1.5
+}
+
+.form-card {
+    margin:20px 0
+}
+
+.form-grid {
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:15px
+}
+
+.form-grid label {
+    display:flex;
+    flex-direction:column;
+    gap:7px;
+    font-weight:600;
+    font-size:13px
+}
+
+.form-grid input,.form-grid select,.form-grid textarea,.resolve input {
+    padding:11px;
+    border:1px solid #dce5e9;
+    border-radius:9px;
+    font:inherit;
+    min-width:0
+}
+
+.form-grid textarea {
+    min-height:70px
+}
+
+.wide {
+    grid-column:1/-1
+}
+
+.btn {
+    display:inline-block;
+    background:#398b83;
+    color:white;
+    border:0;
+    border-radius:9px;
+    padding:11px 17px;
+    text-decoration:none;
+    font-weight:700;
+    cursor:pointer
+}
+
+.btn.danger {
+    background:#c65c62
+}
+
+.btn.small {
+    padding:8px 10px;
+    font-size:12px
+}
+
+.table-wrap {
+    overflow:auto;
+    background:white;
+    border:1px solid #e8eef1;
+    border-radius:14px;
+    margin:16px 0
+}
+
+table {
+    width:100%;
+    border-collapse:collapse;
+    min-width:650px
+}
+
+th,td {
+    text-align:left;
+    padding:13px 15px;
+    border-bottom:1px solid #edf1f3;
+    font-size:13px
+}
+
+th {
+    background:#f7fafb;
+    color:#667788
+}
+
+.status {
+    padding:5px 9px;
+    border-radius:30px;
+    background:#fff3d9;
+    color:#956700;
+    font-size:11px;
+    font-weight:800
+}
+
+.status.aceptada {
+    background:#e2f5e9;
+    color:#267044
+}
+
+.status.rechazada {
+    background:#fde8e8;
+    color:#a53d45
+}
+
+.resolve {
+    display:flex;
+    gap:6px;
+    flex-wrap:wrap;
+    min-width:260px
+}
+
+.resolve input {
+    width:100%;
+    max-width:170px
+}
+
+.notice {
+    padding:12px 15px;
+    background:#e7f5ef;
+    color:#246c50;
+    border-radius:10px;
+    margin:14px 0
+}
+
+.sidebar nav a {
+    font-size:14px
+}
+
+footer {
+    color:#8997a3;
+    font-size:12px;
+    margin-top:35px
+}
+
+@media(max-width:700px) {
+    .main {
+        padding:20px 15px
+    }
+
+    .hero {
+        padding:22px
+    }
+
+    .hero-pet {
+        font-size:35px
+    }
+
+    .form-grid {
+        grid-template-columns:1fr
+    }
+
+    .wide {
+        grid-column:auto
+    }
+
+    .topbar {
+        align-items:flex-start
+    }
+
+    .profile {
+        display:none
+    }
+
+}
+
+/* Administración de productos e imágenes */
+.store-hero {
+    background:linear-gradient(120deg,#287d78,#70aaa0);
+    color:#fff;
+    border-radius:20px;
+    padding:28px 32px;
+    margin:0 0 22px;
+    box-shadow:0 12px 30px #2b71631c
+}
+
+.store-hero h2 {
+    font-size:27px;
+    margin:9px 0
+}
+
+.store-hero p {
+    margin:0;
+    line-height:1.6
+}
+
+.eyebrow.light {
+    color:#e5fffa
+}
+
+.product-form-heading {
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:15px;
+    margin-bottom:18px
+}
+
+.product-form-heading h2 {
+    margin:5px 0
+}
+
+.product-form-heading p {
+    color:#718096;
+    margin:5px 0
+}
+
+.product-form {
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:15px
+}
+
+.product-form>div {
+    display:flex;
+    flex-direction:column;
+    gap:7px;
+    min-width:0
+}
+
+.product-form label {
+    font-size:13px;
+    font-weight:700
+}
+
+.product-form input,.product-form select,.product-form textarea,.filter-bar input,.filter-bar select {
+    padding:11px 12px;
+    border:1px solid #dce5e9;
+    border-radius:9px;
+    font:inherit;
+    background:#fff;
+    min-width:0
+}
+
+.product-form textarea {
+    min-height:78px;
+    resize:vertical
+}
+
+.product-form small {
+    color:#718096;
+    font-size:12px
+}
+
+.product-form .wide {
+    grid-column:1/-1
+}
+
+.form-actions {
+    display:flex!important;
+    flex-direction:row!important;
+    align-items:center
+}
+
+.current-product-image {
+    display:flex;
+    align-items:center;
+    gap:12px;
+    font-size:12px;
+    color:#718096
+}
+
+.current-product-image img {
+    width:65px;
+    height:65px;
+    object-fit:cover;
+    border-radius:9px
+}
+
+.filter-bar {
+    display:flex;
+    gap:10px;
+    flex-wrap:wrap;
+    margin:18px 0
+}
+
+.filter-bar input {
+    flex:1;
+    min-width:180px
+}
+
+.filter-bar select {
+    min-width:170px
+}
+
+.btn.secondary {
+    background:#eaf1f2;
+    color:#38545b
+}
+
+.section-head {
+    margin:22px 0 12px
+}
+
+.section-head h2 {
+    margin:5px 0
+}
+
+.product-grid {
+    display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(220px,1fr));
+    gap:17px
+}
+
+.product-card {
+    background:#fff;
+    border:1px solid #e8eef1;
+    border-radius:16px;
+    overflow:hidden;
+    box-shadow:0 5px 18px #20304708
+}
+
+.product-picture {
+    height:165px;
+    background:#eef5f3;
+    position:relative;
+    display:grid;
+    place-items:center;
+    overflow:hidden
+}
+
+.product-picture>img {
+    width:100%;
+    height:100%;
+    object-fit:cover
+}
+
+.product-emoji {
+    font-size:54px;
+    display:grid;
+    place-items:center;
+    width:100%;
+    height:100%
+}
+
+.category-tag {
+    position:absolute;
+    left:11px;
+    top:11px;
+    background:#fff;
+    border-radius:30px;
+    padding:5px 9px;
+    font-size:11px;
+    font-weight:700
+}
+
+.product-info {
+    padding:15px
+}
+
+.product-info h3 {
+    margin:0 0 7px;
+    font-size:16px
+}
+
+.product-info p {
+    color:#718096;
+    font-size:13px;
+    min-height:36px
+}
+
+.product-bottom {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:8px;
+    margin:13px 0
+}
+
+.product-bottom strong {
+    font-size:20px;
+    color:#287d78
+}
+
+.product-bottom small {
+    color:#718096
+}
+
+.add-cart {
+    display:flex;
+    gap:7px
+}
+
+.add-cart input {
+    width:58px;
+    border:1px solid #dce5e9;
+    border-radius:8px;
+    padding:8px
+}
+
+.add-cart .btn {
+    flex:1;
+    padding:9px 7px;
+    font-size:12px
+}
+
+.admin-product-actions {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    border-top:1px solid #edf1f3;
+    margin-top:13px;
+    padding-top:10px;
+    font-size:13px
+}
+
+.admin-product-actions a {
+    color:#287d78;
+    font-weight:700;
+    text-decoration:none
+}
+
+.admin-product-actions form {
+    margin:0
+}
+
+.link-danger {
+    border:0;
+    background:none;
+    color:#bd4d55;
+    font:inherit;
+    cursor:pointer
+}
+
+.empty-state {
+    padding:25px;
+    color:#718096;
+    background:#fff;
+    border-radius:12px
+}
+
+@media(max-width:650px) {
+    .product-form {
+        grid-template-columns:1fr
+    }
+
+    .product-form .wide {
+        grid-column:auto
+    }
+
+    .product-form-heading {
+        align-items:flex-start;
+        flex-direction:column
+    }
+
+    .filter-bar>* {
+        width:100%
+    }
+
+    .product-grid {
+        grid-template-columns:repeat(auto-fill,minmax(160px,1fr))
+    }
+
+}
+
+/* Identidad visual compartida */
+.brand img {
+    width:46px;
+    height:46px;
+    object-fit:contain;
+    border-radius:14px
+}
+
+.login-logo {
+    display:block;
+    width:66px;
+    height:66px;
+    margin-bottom:16px
+}
+
+.login-logo img {
+    width:100%;
+    height:100%;
+    object-fit:contain
+}
+
+.landing-body {
+    min-height:100vh;
+    background:#f3f7f8;
+    padding:24px
+}
+
+.landing-wrap {
+    max-width:1120px;
+    margin:auto
+}
+
+.landing-nav {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:26px
+}
+
+.landing-brand {
+    display:flex;
+    align-items:center;
+    gap:11px
+}
+
+.landing-brand img {
+    width:50px;
+    height:50px
+}
+
+.landing-brand b,.landing-brand small {
+    display:block
+}
+
+.landing-brand b {
+    font-size:19px;
+    color:#183b4b
+}
+
+.landing-brand small {
+    font-size:11px;
+    color:#7d9098
+}
+
+.landing-hero {
+    min-height:380px;
+    border-radius:25px;
+    padding:48px;
+    background:linear-gradient(115deg,#087e7b,#26b4a8);
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:30px;
+    color:#fff;
+    overflow:hidden
+}
+
+.landing-copy {
+    max-width:620px
+}
+
+.landing-copy h1 {
+    font-size:clamp(32px,5vw,52px);
+    color:#fff;
+    margin:12px 0
+}
+
+.landing-copy p {
+    font-size:16px;
+    line-height:1.7;
+    color:#e0f8f5
+}
+
+.landing-actions {
+    display:flex;
+    align-items:center;
+    gap:20px;
+    flex-wrap:wrap;
+    margin-top:26px
+}
+
+.landing-button {
+    background:#fff;
+    color:#087d7a
+}
+
+.landing-button:hover {
+    background:#e8f7f5;
+    color:#087d7a
+}
+
+.landing-register {
+    color:#fff;
+    font-size:13px;
+    font-weight:700
+}
+
+.landing-art {
+    display:grid;
+    justify-items:center;
+    gap:8px;
+    flex-shrink:0
+}
+
+.landing-art img {
+    width:190px;
+    height:190px;
+    border-radius:48px;
+    box-shadow:0 18px 50px #064c4a44
+}
+
+.landing-art span {
+    font-size:27px
+}
+
+.landing-features {
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:16px;
+    margin:20px 0
+}
+
+.landing-features article {
+    background:#fff;
+    border:1px solid #e6edef;
+    border-radius:15px;
+    padding:20px
+}
+
+.landing-features b {
+    color:#183b4b
+}
+
+.landing-features p {
+    font-size:13px;
+    color:#7d9098;
+    margin-bottom:0
+}
+
+.cashier-layout {
+    display:grid;
+    grid-template-columns:minmax(240px,330px) minmax(0,1fr);
+    gap:18px;
+    align-items:start
+}
+
+.cashier-add {
+    display:grid;
+    gap:9px
+}
+
+.cashier-add label {
+    font-size:12px;
+    font-weight:700;
+    color:#536971
+}
+
+.cashier-add input,.cashier-add select {
+    width:100%;
+    padding:11px;
+    border:1px solid #dfe8ea;
+    border-radius:9px;
+    background:#fff;
+    font:13px 'DM Sans',sans-serif
+}
+
+.cashier-tip {
+    font-size:12px;
+    color:#7d9098;
+    line-height:1.5
+}
+
+.cashier-title {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:12px;
+    margin-bottom:14px
+}
+
+.cashier-title h2 {
+    margin:5px 0
+}
+
+.cashier-total {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 4px;
+    border-top:1px solid #e6edef;
+    margin-top:15px
+}
+
+.cashier-total strong {
+    font-size:27px;
+    color:#087d7a
+}
+
+.cashier-actions {
+    display:flex;
+    justify-content:space-between;
+    gap:10px;
+    flex-wrap:wrap
+}
+
+.cashier-actions form {
+    margin:0
+}
+
+.btn.danger {
+    background:#b84e56
+}
+
+.notice {
+    padding:12px 15px;
+    border-radius:10px;
+    background:#fff4e5;
+    color:#8a5a12;
+    font-size:13px;
+    margin-bottom:18px
+}
+
+.notice.success {
+    background:#e8f6f4;
+    color:#087d7a
+}
+
+@media(max-width:760px) {
+    .cashier-layout {
+        grid-template-columns:1fr
+    }
+
+    .landing-hero {
+        padding:28px;
+        min-height:0
+    }
+
+    .landing-art img {
+        width:125px;
+        height:125px
+    }
+
+    .landing-features {
+        grid-template-columns:1fr
+    }
+
+    .landing-body {
+        padding:14px
+    }
+
+}
+
+/* VetCare: diseño visual consistente en todas las secciones */
+.page-ribbon {
+    position:relative;
+    overflow:hidden;
+    display:flex;
+    align-items:center;
+    gap:15px;
+    padding:16px 22px;
+    margin:-4px 0 24px;
+    background:linear-gradient(110deg,#e6f6f3,#f4fbfa);
+    border:1px solid #d7eeea;
+    border-radius:17px;
+    color:#225c5a
+}
+
+.page-ribbon-icon {
+    display:grid;
+    place-items:center;
+    width:46px;
+    height:46px;
+    background:#fff;
+    border-radius:14px;
+    font-size:24px;
+    flex-shrink:0
+}
+
+.page-ribbon strong,.page-ribbon small {
+    display:block
+}
+
+.page-ribbon strong {
+    font-size:14px
+}
+
+.page-ribbon small {
+    margin-top:5px;
+    color:#668782;
+    font-size:12px
+}
+
+.page-ribbon-decoration {
+    margin-left:auto;
+    color:#a4d9d2;
+    font-size:26px;
+    white-space:nowrap
+}
+
+.main {
+    min-width:0
+}
+
+.form-card,.table-card,.quick-card,.stat-card {
+    box-shadow:0 8px 25px #20304709
+}
+
+.table-card {
+    margin:18px 0
+}
+
+.table-wrap {
+    box-shadow:0 5px 20px #20304706
+}
+
+.pet-intro {
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:18px;
+    background:linear-gradient(115deg,#176d71,#35a79b);
+    border-radius:21px;
+    padding:26px 32px;
+    color:white;
+    margin-bottom:21px;
+    overflow:hidden
+}
+
+.pet-intro h2 {
+    color:white;
+    font-size:25px;
+    margin:9px 0
+}
+
+.pet-intro p {
+    line-height:1.55;
+    max-width:570px;
+    margin:0;
+    color:#e6fffb;
+    font-size:14px
+}
+
+.pet-intro .eyebrow {
+    color:#c8f9f1
+}
+
+.pet-intro-icon {
+    font-size:56px;
+    white-space:nowrap
+}
+
+.pet-layout {
+    display:grid;
+    grid-template-columns:minmax(0,2fr) minmax(230px,1fr);
+    gap:20px;
+    align-items:stretch
+}
+
+.pet-form-card {
+    margin:0!important;
+    min-width:0;
+    padding:25px!important
+}
+
+.pet-section-title {
+    display:flex;
+    align-items:center;
+    gap:13px;
+    margin-bottom:23px
+}
+
+.pet-section-title h2 {
+    margin:0 0 5px
+}
+
+.pet-section-title p {
+    font-size:13px;
+    color:#83949a;
+    margin:0
+}
+
+.pet-icon {
+    display:grid;
+    place-items:center;
+    background:#e4f5f1;
+    color:#21877f;
+    border-radius:12px;
+    width:42px;
+    height:42px;
+    font-size:22px;
+    flex-shrink:0
+}
+
+.pet-form-card .pet-form {
+    display:grid!important;
+    grid-template-columns:repeat(2,minmax(0,1fr))!important;
+    gap:17px!important
+}
+
+.pet-form label {
+    display:flex;
+    flex-direction:column;
+    gap:8px;
+    min-width:0;
+    font-size:13px
+}
+
+.pet-form label.wide,.pet-form .wide {
+    grid-column:1/-1
+}
+
+.pet-form input,.pet-form select,.pet-form textarea {
+    width:100%;
+    min-width:0;
+    max-width:100%;
+    box-sizing:border-box;
+    background:#fbfdfd
+}
+
+.pet-form textarea {
+    resize:vertical
+}
+
+.pet-form-actions {
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    margin-top:4px
+}
+
+.pet-form-actions .btn {
+    width:auto
+}
+
+.pet-help {
+    display:flex;
+    flex-direction:column;
+    align-items:flex-start;
+    background:linear-gradient(180deg,#eef9f6,#fff);
+    border:1px solid #d9eeea;
+    border-radius:17px;
+    padding:26px;
+    min-width:0
+}
+
+.pet-help-emoji {
+    font-size:49px
+}
+
+.pet-help h3 {
+    font-size:19px;
+    line-height:1.35;
+    margin:16px 0 9px;
+    color:#24545a
+}
+
+.pet-help p {
+    font-size:13px;
+    line-height:1.7;
+    color:#6d8789
+}
+
+.pet-help-count {
+    margin:auto 0 20px;
+    padding-top:22px;
+    display:flex;
+    align-items:center;
+    gap:11px
+}
+
+.pet-help-count strong {
+    font-size:35px;
+    color:#188b83
+}
+
+.pet-help-count span {
+    font-size:12px;
+    color:#668782
+}
+
+.pet-list {
+    margin-top:25px
+}
+
+.pet-cards {
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(245px,1fr));
+    gap:17px
+}
+
+.pet-card {
+    background:white;
+    border:1px solid #e4eeef;
+    border-radius:17px;
+    padding:20px;
+    box-shadow:0 8px 22px #20304709;
+    min-width:0
+}
+
+.pet-card-top {
+    display:flex;
+    align-items:center;
+    gap:12px
+}
+
+.pet-avatar {
+    display:grid;
+    place-items:center;
+    flex-shrink:0;
+    width:53px;
+    height:53px;
+    background:#e9f7f3;
+    border-radius:15px;
+    font-size:29px
+}
+
+.pet-card h3 {
+    margin:0 0 4px;
+    color:#254b55
+}
+
+.pet-card-top p {
+    font-size:12px;
+    color:#84969b;
+    margin:0
+}
+
+.pet-facts {
+    display:flex;
+    flex-wrap:wrap;
+    gap:9px;
+    margin:17px 0
+}
+
+.pet-facts span {
+    background:#f1f8f7;
+    border-radius:8px;
+    padding:8px 10px;
+    font-size:12px;
+    color:#48736f
+}
+
+.pet-notes {
+    font-size:12px;
+    color:#6c8087;
+    line-height:1.6;
+    overflow-wrap:anywhere
+}
+
+.pet-card-actions {
+    display:flex;
+    gap:9px;
+    border-top:1px solid #e9f0f0;
+    padding-top:15px;
+    margin-top:16px
+}
+
+.pet-card-actions form {
+    margin:0
+}
+
+.pet-empty {
+    text-align:center;
+    background:white;
+    border:1px dashed #cce4df;
+    border-radius:16px;
+    padding:35px
+}
+
+.pet-empty span {
+    font-size:43px
+}
+
+.pet-empty h3 {
+    margin:10px 0
+}
+
+.pet-empty p {
+    color:#819197;
+    font-size:13px
+}
+
+@media(max-width:1050px) {
+    .pet-layout {
+        grid-template-columns:1fr
+    }
+
+    .pet-help {
+        display:none
+    }
+
+}
+
+@media(max-width:650px) {
+    .pet-form-card .pet-form {
+        grid-template-columns:1fr!important
+    }
+
+    .pet-form label.wide,.pet-form .wide {
+        grid-column:1
+    }
+
+    .pet-intro {
+        padding:22px
+    }
+
+    .pet-intro-icon,.page-ribbon-decoration {
+        display:none
+    }
+
+    .pet-intro h2 {
+        font-size:21px
+    }
+
+    .page-ribbon {
+        padding:13px
+    }
+
+    .pet-card-actions {
+        flex-wrap:wrap
+    }
+
+}
+
+/* VetCare: rediseño de cuentas y acceso */
+[hidden] {
+    display:none!important
+}
+
+.users-hero {
+    background:linear-gradient(115deg,#126e72,#26a89c 70%,#55c8b2)
+}
+
+.user-heading {
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:18px;
+    flex-wrap:wrap;
+    margin:30px 0 15px
+}
+
+.user-heading h2 {
+    margin:0 0 6px
+}
+
+.user-heading p,.account-panel>p {
+    color:#718096;
+    font-size:13px;
+    margin:0
+}
+
+.account-panel {
+    border:1px solid #d5ebe7;
+    box-shadow:0 15px 45px #1b655c12;
+    padding:28px;
+    margin:18px 0 25px;
+    animation:appear .22s ease
+}
+
+.account-panel h2 {
+    margin:0 0 8px
+}
+
+.account-panel .form-grid {
+    margin-top:22px
+}
+
+.account-panel .form-grid label {
+    min-width:0
+}
+
+.account-panel .form-grid input,.account-panel .form-grid select {
+    width:100%;
+    max-width:100%
+}
+
+.form-buttons {
+    display:flex;
+    gap:12px;
+    flex-wrap:wrap
+}
+
+.account-actions {
+    display:flex;
+    gap:9px;
+    align-items:center;
+    flex-wrap:wrap
+}
+
+.account-actions form {
+    margin:0
+}
+
+.account-actions button {
+    white-space:nowrap
+}
+
+.back-home {
+    display:inline-flex;
+    align-items:center;
+    gap:7px;
+    color:#087d7a;
+    font-weight:700;
+    font-size:13px;
+    margin-bottom:22px;
+    padding:9px 13px;
+    border-radius:10px;
+    background:#eaf7f5;
+    transition:.2s
+}
+
+.back-home:hover {
+    background:#d3eeea;
+    transform:translateX(-2px)
+}
+
+.login-card {
+    border:1px solid #dcefeb;
+    box-shadow:0 24px 70px #125e6020
+}
+
+.login-body {
+    background:radial-gradient(circle at 15% 20%,#d2f2e9,transparent 40%),radial-gradient(circle at 90% 90%,#bce5e3,transparent 45%),#f4f9fa
+}
+
+.btn {
+    transition:background .2s,transform .2s,box-shadow .2s
+}
+
+.btn:hover {
+    transform:translateY(-1px);
+    box-shadow:0 6px 16px #17665a1b
+}
+
+@keyframes appear {
+    from {
+        opacity:0;
+        transform:translateY(-7px)
+    }
+
+    to {
+        opacity:1;
+        transform:translateY(0)
+    }
+
+}
+
+@media(max-width:650px) {
+    .user-heading {
+        align-items:stretch
+    }
+
+    .user-heading .btn {
+        width:100%
+    }
+
+    .account-panel {
+        padding:18px
+    }
+
+    .account-actions {
+        min-width:145px
+    }
+
+}
+
+/* Formulario de mascotas desplegable */
+.pet-toolbar {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:18px;
+    padding:22px 26px;
+    margin:0 0 20px;
+    background:#fff;
+    border:1px solid #dcebe9;
+    border-radius:18px;
+    box-shadow:0 8px 24px rgba(16,91,89,.06)
+}
+
+.pet-toolbar h2 {
+    margin:0 0 5px;
+    color:#174d50
+}
+
+.pet-toolbar p {
+    margin:0;
+    color:#637b80;
+    font-size:14px
+}
+
+.pet-toolbar .btn {
+    white-space:nowrap;
+    flex-shrink:0
+}
+
+.pet-collapsible[hidden] {
+    display:none!important
+}
+
+.pet-collapsible:not([hidden]) {
+    animation:petReveal .24s ease-out
+}
+
+@keyframes petReveal {
+    from {
+        opacity:0;
+        transform:translateY(-8px)
+    }
+
+    to {
+        opacity:1;
+        transform:translateY(0)
+    }
+
+}
+
+@media(max-width:650px) {
+    .pet-toolbar {
+        flex-direction:column;
+        align-items:stretch;
+        padding:19px
+    }
+
+    .pet-toolbar .btn {
+        width:100%;
+        text-align:center
+    }
+
+}
+
+/* VetCare: inventario desplegable y portada enriquecida */
+.inventory-toolbar {
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:18px;
+    background:white;
+    border:1px solid #dcebe9;
+    border-radius:18px;
+    padding:23px 26px;
+    margin:20px 0;
+    box-shadow:0 8px 24px #105b5910
+}
+
+.inventory-toolbar h2 {
+    margin:7px 0;
+    color:#174d50
+}
+
+.inventory-toolbar p {
+    margin:0;
+    color:#637b80;
+    line-height:1.55;
+    font-size:14px;
+    max-width:680px
+}
+
+.inventory-toolbar .btn {
+    flex-shrink:0
+}
+
+.inventory-toolbar + div:not([hidden]) {
+    animation:petReveal .24s ease-out
+}
+
+.inventory-toolbar + div .product-admin-form {
+    margin-top:0
+}
+
+.landing-about {
+    display:grid;
+    grid-template-columns:minmax(0,1.6fr) minmax(240px,1fr);
+    gap:25px;
+    align-items:center;
+    padding:35px 10px
+}
+
+.landing-about h2,.gallery-heading h2 {
+    font-size:clamp(23px,3vw,34px);
+    line-height:1.2;
+    margin:9px 0 15px;
+    color:#194c50
+}
+
+.landing-about p {
+    font-size:15px;
+    color:#617a80;
+    line-height:1.8
+}
+
+.landing-about aside {
+    background:linear-gradient(145deg,#e5f8f3,#f7fdfb);
+    border:1px solid #d3eee7;
+    border-radius:22px;
+    padding:32px
+}
+
+.landing-about aside span {
+    font-size:44px
+}
+
+.landing-about aside h3 {
+    font-size:20px;
+    color:#155e5d
+}
+
+.landing-gallery {
+    padding:30px 0 38px
+}
+
+.gallery-heading {
+    text-align:center;
+    margin-bottom:22px
+}
+
+.gallery-heading p {
+    color:#738c91
+}
+
+.gallery-grid {
+    display:grid;
+    grid-template-columns:repeat(4,minmax(0,1fr));
+    gap:16px
+}
+
+.gallery-tile {
+    margin:0;
+    min-width:0;
+    border-radius:20px;
+    overflow:hidden;
+    background:#fff;
+    box-shadow:0 10px 30px #1c5a5810;
+    border:1px solid #e2eeeb;
+    transition:transform .2s,box-shadow .2s
+}
+
+.gallery-tile:hover {
+    transform:translateY(-5px);
+    box-shadow:0 18px 35px #1c5a5820
+}
+
+.gallery-illustration {
+    height:180px;
+    display:grid;
+    place-items:center;
+    font-size:85px;
+    text-shadow:0 12px 20px #123e3b18
+}
+
+.gallery-dog .gallery-illustration {
+    background:radial-gradient(circle at 70% 30%,#fef3c7,#c6ebe1)
+}
+
+.gallery-cat .gallery-illustration {
+    background:radial-gradient(circle at 70% 30%,#f7dbe8,#cceaf5)
+}
+
+.gallery-health .gallery-illustration {
+    background:radial-gradient(circle at 70% 30%,#dcfce7,#b7e4d8)
+}
+
+.gallery-shop .gallery-illustration {
+    background:radial-gradient(circle at 70% 30%,#ffe3cc,#e3e9ff)
+}
+
+.gallery-tile figcaption {
+    padding:17px
+}
+
+.gallery-tile figcaption strong,.gallery-tile figcaption span {
+    display:block
+}
+
+.gallery-tile figcaption strong {
+    color:#21585a;
+    font-size:14px
+}
+
+.gallery-tile figcaption span {
+    color:#73878d;
+    font-size:12px;
+    line-height:1.6;
+    margin-top:6px
+}
+
+.landing-nav-actions {
+    display:flex;
+    gap:20px;
+    align-items:center
+}
+
+.landing-gallery-link {
+    font-size:14px;
+    color:#216d69;
+    font-weight:700;
+    text-decoration:none
+}
+
+@media(max-width:900px) {
+    .gallery-grid {
+        grid-template-columns:repeat(2,minmax(0,1fr))
+    }
+
+}
+
+@media(max-width:700px) {
+    .inventory-toolbar {
+        flex-direction:column;
+        align-items:stretch;
+        padding:19px
+    }
+
+    .inventory-toolbar .btn {
+        width:100%
+    }
+
+    .landing-about {
+        grid-template-columns:1fr;
+        padding:26px 0
+    }
+
+    .gallery-illustration {
+        height:145px;
+        font-size:65px
+    }
+
+    .gallery-grid {
+        gap:10px
+    }
+
+    .gallery-tile figcaption {
+        padding:12px
+    }
+
+    .landing-nav-actions {
+        gap:9px
+    }
+
+    .landing-gallery-link {
+        font-size:12px
+    }
+
+}
+
+/* VetCare: páginas internas con identidad visual enriquecida */
+.vc-showcase {
+    display:grid;
+    grid-template-columns:minmax(0,1.3fr) minmax(220px,.85fr);
+    align-items:stretch;
+    overflow:hidden;
+    min-height:255px;
+    background:linear-gradient(120deg,#146b6a,#278e85 80%);
+    border-radius:24px;
+    margin:8px 0 22px;
+    box-shadow:0 16px 34px #145f5b20;
+    color:#fff
+}
+
+.vc-showcase-copy {
+    padding:32px 34px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center
+}
+
+.vc-kicker {
+    font-size:11px;
+    letter-spacing:2px;
+    font-weight:800;
+    color:#c3f8eb
+}
+
+.vc-showcase h2 {
+    font-size:clamp(23px,2.8vw,35px);
+    line-height:1.16;
+    margin:12px 0
+}
+
+.vc-showcase p {
+    color:#e2faf4;
+    font-size:14px;
+    line-height:1.7;
+    max-width:540px;
+    margin:0 0 18px
+}
+
+.vc-showcase-pill {
+    display:inline-block;
+    align-self:flex-start;
+    border:1px solid #ffffff50;
+    border-radius:99px;
+    padding:7px 12px;
+    font-size:12px;
+    color:#effffb
+}
+
+.vc-showcase img {
+    width:100%;
+    height:100%;
+    min-height:255px;
+    object-fit:cover
+}
+
+.vc-metrics {
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(165px,1fr));
+    gap:15px;
+    margin:20px 0 29px
+}
+
+.vc-metric {
+    padding:20px 22px;
+    border:1px solid #dcece8;
+    background:#fff;
+    border-radius:18px;
+    box-shadow:0 8px 24px #18564e0b
+}
+
+.vc-metric span {
+    display:block;
+    color:#607e7d;
+    font-size:13px;
+    margin-bottom:12px
+}
+
+.vc-metric strong {
+    display:block;
+    color:#175e5c;
+    font-size:29px;
+    line-height:1.2;
+    overflow-wrap:anywhere
+}
+
+.vc-section-heading {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:12px;
+    margin:25px 0 12px
+}
+
+.vc-section-heading h2 {
+    font-size:21px;
+    margin:0 0 5px;
+    color:#1d4c50
+}
+
+.vc-section-heading p {
+    margin:0;
+    color:#71858b;
+    font-size:13px
+}
+
+.vc-section-heading>span {
+    color:#7faea6;
+    font-size:12px;
+    white-space:nowrap
+}
+
+.vc-table {
+    border-radius:18px;
+    box-shadow:0 12px 32px #194e4c0b;
+    border-color:#dfefea
+}
+
+.vc-table th {
+    background:#eaf6f2;
+    color:#376c67;
+    text-transform:uppercase;
+    font-size:11px;
+    letter-spacing:.7px
+}
+
+.vc-table td {
+    padding-top:17px;
+    padding-bottom:17px
+}
+
+.vc-table tr:hover td {
+    background:#f7fcfa
+}
+
+.vc-empty {
+    text-align:center;
+    background:linear-gradient(145deg,#fff,#f0faf7);
+    border:1px dashed #bddfd5;
+    border-radius:22px;
+    padding:38px 24px 44px;
+    min-height:220px
+}
+
+.vc-empty-icon {
+    font-size:56px;
+    line-height:1.2
+}
+
+.vc-empty h3 {
+    font-size:21px;
+    color:#1d5a57;
+    margin:13px 0 8px
+}
+
+.vc-empty p {
+    color:#71858b;
+    font-size:14px;
+    line-height:1.7;
+    margin:0 auto 18px;
+    max-width:480px
+}
+
+.vc-empty .btn {
+    margin-top:3px
+}
+
+@media(max-width:760px) {
+    .vc-showcase {
+        grid-template-columns:1fr
+    }
+
+    .vc-showcase-copy {
+        padding:26px
+    }
+
+    .vc-showcase img {
+        height:185px;
+        min-height:0
+    }
+
+    .vc-section-heading>span {
+        display:none
+    }
+
+    .vc-metrics {
+        grid-template-columns:repeat(2,minmax(0,1fr))
+    }
+
+    .vc-metric {
+        padding:17px
+    }
+
+    .vc-metric strong {
+        font-size:23px
+    }
+
+}
+
+@media(max-width:420px) {
+    .vc-metrics {
+        grid-template-columns:1fr
+    }
+
+}
+
+/* Ajuste compacto de TODAS las ilustraciones de páginas internas */
+.vc-showcase {
+    grid-template-columns:minmax(0,1fr) 190px;
+    min-height:0;
+    max-height:none;
+    align-items:center;
+    margin:8px 0 16px;
+    border-radius:18px
+}
+
+.vc-showcase-copy {
+    padding:18px 24px
+}
+
+.vc-showcase h2 {
+    font-size:clamp(19px,2vw,25px);
+    margin:6px 0
+}
+
+.vc-showcase p {
+    font-size:12px;
+    line-height:1.45;
+    margin:0 0 9px
+}
+
+.vc-showcase-pill {
+    font-size:10px;
+    padding:5px 9px
+}
+
+.vc-showcase img {
+    display:block;
+    width:175px;
+    height:145px;
+    min-height:0;
+    max-width:100%;
+    object-fit:contain;
+    justify-self:center;
+    border-radius:12px
+}
+
+.vc-metrics {
+    margin:12px 0 18px;
+    gap:12px
+}
+
+.vc-metric {
+    padding:13px 16px
+}
+
+.vc-metric span {
+    margin-bottom:5px
+}
+
+.vc-metric strong {
+    font-size:24px
+}
+
+@media(max-width:760px) {
+    .vc-showcase {
+        grid-template-columns:minmax(0,1fr) 100px;
+        gap:6px
+    }
+
+    .vc-showcase-copy {
+        padding:15px
+    }
+
+    .vc-showcase h2 {
+        font-size:18px
+    }
+
+    .vc-showcase p {
+        font-size:11px
+    }
+
+    .vc-showcase img {
+        width:95px;
+        height:100px;
+        min-height:0
+    }
+
+    .vc-showcase-pill {
+        display:none
+    }
+
+}
+
+@media(max-width:420px) {
+    .vc-showcase {
+        grid-template-columns:minmax(0,1fr) 78px
+    }
+
+    .vc-showcase img {
+        width:76px;
+        height:90px
+    }
+
+}
+
+/* VetCare 2026: encabezados con fotos pequeñas, sin bloques gigantes */
+.vc-showcase {
+    display:flex!important;
+    align-items:center!important;
+    justify-content:space-between!important;
+    gap:14px!important;
+    min-height:0!important;
+    height:auto!important;
+    max-height:none!important;
+    padding:12px 18px!important;
+    margin:8px 0 15px!important;
+    border-radius:16px!important;
+    overflow:hidden!important;
+    background:linear-gradient(110deg,#126e6b,#269c8d)!important
+}
+
+.vc-showcase-copy {
+    padding:0!important;
+    min-width:0!important;
+    flex:1!important
+}
+
+.vc-showcase h2 {
+    font-size:clamp(17px,2vw,22px)!important;
+    margin:4px 0!important;
+    line-height:1.2!important
+}
+
+.vc-showcase p {
+    font-size:12px!important;
+    line-height:1.35!important;
+    margin:0 0 6px!important;
+    max-width:640px!important
+}
+
+.vc-showcase-pill {
+    display:none!important
+}
+
+.vc-kicker {
+    font-size:9px!important;
+    letter-spacing:1px!important
+}
+
+.vc-photo-box {
+    flex:0 0 132px!important;
+    width:132px!important;
+    max-width:132px!important;
+    display:flex!important;
+    flex-direction:column!important;
+    align-items:center!important;
+    gap:4px!important;
+    background:rgba(255,255,255,.12);
+    border-radius:12px;
+    padding:5px!important
+}
+
+.vc-showcase .vc-photo-box img {
+    display:block!important;
+    width:122px!important;
+    height:86px!important;
+    min-height:0!important;
+    max-height:86px!important;
+    max-width:122px!important;
+    object-fit:cover!important;
+    object-position:center!important;
+    border-radius:9px!important
+}
+
+.vc-meme {
+    display:block!important;
+    font-size:9px!important;
+    font-weight:700!important;
+    text-align:center!important;
+    color:white!important;
+    line-height:1.2!important
+}
+
+.vc-metrics {
+    margin:12px 0 18px!important;
+    gap:10px!important
+}
+
+.vc-metric {
+    padding:13px 17px!important
+}
+
+@media(max-width:600px) {
+    .vc-showcase {
+        padding:11px!important;
+        gap:8px!important
+    }
+
+    .vc-photo-box {
+        flex-basis:92px!important;
+        width:92px!important;
+        max-width:92px!important;
+        padding:4px!important
+    }
+
+    .vc-showcase .vc-photo-box img {
+        width:84px!important;
+        height:70px!important;
+        max-width:84px!important;
+        max-height:70px!important
+    }
+
+    .vc-meme {
+        font-size:8px!important
+    }
+
+    .vc-showcase p {
+        font-size:11px!important
+    }
+
+    .vc-showcase h2 {
+        font-size:16px!important
+    }
+
+}
+
+/* VetCare: actualización visual, sin cambios en permisos */
+body:not(.landing-body){background:#f8f7f2}.layout .sidebar{background:#183d36}.layout .sidebar nav a{border-radius:8px}.layout .sidebar nav a:hover{background:#286453}.main .hero{background:linear-gradient(110deg,#183d36,#398b83);border-radius:18px;min-height:190px}.main .hero h2{font-family:Georgia,serif;font-size:32px}.main .stat-card,.main .quick-card,.main .form-card{border:1px solid #e1e6dc;box-shadow:0 6px 20px #183d3609}.main .quick-card{border-top:3px solid #9db8a4}.main .quick-card:hover{border-top-color:#bd6748}.main .page-ribbon{background:#e6eee4;color:#183d36}.main .hero-pet img{width:145px;height:115px;object-fit:cover;border-radius:14px}.main .hero-pet{flex-shrink:0}.main .topbar h1{color:#183d36}@media(max-width:600px){.main .hero h2{font-size:25px}.main .hero-pet img{width:85px;height:85px}}

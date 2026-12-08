@@ -1,0 +1,8 @@
+VETCARE - ACTUALIZACIÓN DE ROLES
+1. Exporta veterinariadb desde phpMyAdmin y respalda la carpeta anterior.
+2. Sustituye la carpeta veterinaria_sistema en htdocs por esta versión (conserva cualquier archivo de configuración o foto local adicional).
+3. Con Apache y MySQL activos, importa SOLO actualizacion_roles.sql en la base veterinariadb existente. No repitas las actualizaciones antiguas.
+4. Inicia sesión como administrador y crea cuentas de veterinario y estilista en Usuarios y empleados.
+5. Cliente: registra mascota y solicita cita seleccionando especialidad. Empleado: acepta la cita. Especialista: registra atención. Cliente y administrador pueden consultar el resultado.
+Las citas anteriores se clasifican como veterinarias por defecto. La agenda es compartida por cada especialidad; no hay asignación individual. Los registros de atención se guardan en la cita y se eliminan si se elimina la cita según las reglas anteriores.
+Este ZIP no incluye la base original veterinariadb.sql; requiere la base existente. Migración diseñada para MariaDB de XAMPP. No se ha probado contra una base real.

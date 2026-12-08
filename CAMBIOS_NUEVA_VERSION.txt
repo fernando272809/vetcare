@@ -1,0 +1,1 @@
+VetCare: Inventario desplegable con boton Agregar producto, edicion administrativa visible al entrar por Editar. Index: descripcion ampliada y galeria ilustrada de cuatro tarjetas. No se requiere modificar la base de datos.

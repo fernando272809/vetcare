@@ -1,0 +1,16 @@
+VetCare - Actualización de diseño y usuarios
+
+1. login.php: botón «Volver al inicio» hacia index.php.
+2. usuarios.php: administrador puede crear, editar y eliminar cuentas, con formularios desplegables.
+3. usuarios-ui.js: controles para abrir/cerrar los formularios sin recargar la página.
+4. sistema.css: mejoras visuales y adaptación a móvil.
+5. Se conserva la contraseña si el administrador deja vacío el campo de edición.
+6. No se permite borrar la propia cuenta ni eliminar al último administrador.
+7. Al crear una cuenta de cliente desde el panel también se crea su registro en clientes.
+
+INSTALACIÓN
+- Realiza una copia de seguridad de la carpeta del sistema y de MySQL.
+- Sustituye los archivos del proyecto por los del ZIP.
+- No es necesario ejecutar SQL adicional para estas modificaciones.
+- Prueba en tu servidor PHP/MySQL, especialmente la eliminación de usuarios que tengan compras, citas u otros registros asociados.
+- Si la base de datos impide borrar una cuenta con registros relacionados, aparecerá un error y no se eliminará.

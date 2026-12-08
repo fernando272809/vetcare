@@ -1,0 +1,1 @@
+Se reemplazaron las ilustraciones grandes de clientes, mascotas y citas por fotos pequeñas de Unsplash y frases originales tipo meme. Las fotos necesitan conexión a Internet. Si el navegador conserva CSS anterior, pulsa Ctrl+F5. No se modifica la base de datos.

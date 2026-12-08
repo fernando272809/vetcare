@@ -1,0 +1,13 @@
+VETCARE - CORRECCION DEL ERROR 1451
+
+1. Haz una copia de seguridad de tu base de datos y proyecto.
+2. Abre phpMyAdmin y selecciona la base de datos veterinariadb.
+3. Importa CORRECCION_BAJAS.sql UNA SOLA VEZ.
+   Si ya existe la columna activo, NO vuelvas a ejecutar el ALTER TABLE.
+4. Copia la carpeta veterinaria_sistema a htdocs, sustituyendo los archivos anteriores.
+5. En Usuarios y empleados usa Dar de baja; la cuenta pierde acceso y sus ventas se conservan.
+6. Puedes reactivar una cuenta dada de baja con el boton Reactivar.
+
+NOTA: Dar de baja NO borra fisicamente el usuario; es intencional para preservar
+la integridad referencial de ventas, citas y otros registros.
+La instalacion debe probarse con XAMPP y MySQL activos.

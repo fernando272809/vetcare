@@ -1,0 +1,1 @@
+<?php require_once 'auth.php'; requiereSesion(); $r=$_SESSION['rol']; $destinos=['administrador'=>'admin_panel.php','empleado'=>'empleado_panel.php','cliente'=>'cliente.php','veterinario'=>'veterinario_panel.php','estilista'=>'estilista_panel.php']; if(!isset($destinos[$r])){http_response_code(403);exit('Rol no habilitado.');} ir($destinos[$r]);
